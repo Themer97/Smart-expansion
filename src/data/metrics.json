@@ -1,0 +1,32 @@
+[
+  {
+    "id": "75001",
+    "name": "1st Arrondissement",
+    "score": 0.55
+  },
+  {
+    "id": "75004",
+    "name": "4th Arrondissement",
+    "score": 0.586
+  },
+  {
+    "id": "75011",
+    "name": "11th Arrondissement",
+    "score": 0.547
+  },
+  {
+    "id": "75018",
+    "name": "18th Arrondissement",
+    "score": 0.479
+  },
+  {
+    "id": "75016",
+    "name": "16th Arrondissement",
+    "score": 0.601
+  },
+  {
+    "id": "75020",
+    "name": "20th Arrondissement",
+    "score": 0.703
+  }
+]

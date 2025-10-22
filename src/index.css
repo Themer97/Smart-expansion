@@ -1,0 +1,8 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; margin: 0; background: #071022; color: #fff; }
+.leaflet-container { height: 100%; width: 100%; border-radius: 6px; }
+.card-img { width: 100px; height: 72px; object-fit: cover; border-radius: 6px; }
