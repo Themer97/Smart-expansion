@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "11th Arrondissement",
+        "population": 155000,
+        "rent_index": 0.78,
+        "agencies": 48,
+        "score": 0.85,
+        "short": "Densely populated and dynamic area."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [2.36, 48.85],
+            [2.38, 48.85],
+            [2.38, 48.87],
+            [2.36, 48.87],
+            [2.36, 48.85]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "18th Arrondissement",
+        "population": 200000,
+        "rent_index": 0.72,
+        "agencies": 41,
+        "score": 0.72,
+        "short": "Touristic area with strong rental demand."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [2.34, 48.89],
+            [2.36, 48.89],
+            [2.36, 48.91],
+            [2.34, 48.91],
+            [2.34, 48.89]
+          ]
+        ]
+      }
+    }
+  ]
+}

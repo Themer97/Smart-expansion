@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Century 21 République" },
+      "geometry": { "type": "Point", "coordinates": [2.3675, 48.8665] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Orpi Bastille" },
+      "geometry": { "type": "Point", "coordinates": [2.3733, 48.8538] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Laforêt Montmartre" },
+      "geometry": { "type": "Point", "coordinates": [2.3435, 48.8899] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "ERA Champs-Élysées" },
+      "geometry": { "type": "Point", "coordinates": [2.3028, 48.8695] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Foncia Saint-Germain" },
+      "geometry": { "type": "Point", "coordinates": [2.3368, 48.8532] }
+    }
+  ]
+}
