@@ -24,11 +24,11 @@ export default function MapView() {
   const [geo, setGeo] = useState(null);
 
   useEffect(() => {
-  fetch('/data/paris_arrondissements.geojson')
-    .then((r) => r.json())
-    .then(setGeo)
-    .catch((err) => console.error('Error loading GeoJSON:', err));
-}, []);
+    fetch('/data/paris_arrondissements.geojson')
+      .then((r) => r.json())
+      .then(setGeo)
+      .catch((err) => console.error('Error loading GeoJSON:', err));
+  }, []);
 
 
   // Marker icon for agencies
@@ -55,12 +55,11 @@ export default function MapView() {
     const p = feature.properties;
     const popupContent = `
       <div style="color:#000">
-        <h3>${p.name}</h3>
-        <p><strong>Population:</strong> ${p.population}</p>
-        <p><strong>Rent index:</strong> ${p.rent_index}</p>
-        <p><strong>Agencies:</strong> ${p.agencies}</p>
-        <p><strong>Score:</strong> ${p.score?.toFixed(2) || '—'}</p>
-        <p>${p.short}</p>
+        <p><strong>Population:</strong> ${p.population ?? "N/A"}</p>
+        <p><strong>Rent index:</strong> ${p.rent_index ?? "N/A"}</p>
+        <p><strong>Agencies:</strong> ${p.agencies ?? "N/A"}</p>
+        <p><strong>Score:</strong> ${p.score ? p.score.toFixed(2) : "N/A"}</p>
+        <p>${p.short ?? ""}</p>
       </div>`;
     layer.bindPopup(popupContent);
     layer.bindTooltip(p.name, {
